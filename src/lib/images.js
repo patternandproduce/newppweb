@@ -51,9 +51,9 @@ const def = {
     alt: "Black and white fashion photograph of a dress with a sheer back panel",
   },
   "home-workforce": {
-    ws: [600, 1000, 1600, 2067],
-    w: 2067,
-    h: 3846,
+    ws: [600, 1000, 1600],
+    w: 1600,
+    h: 2977,
     alt: "Black and white fashion photograph of a draping dress with a sheer back panel",
   },
   "flat-pack": {
