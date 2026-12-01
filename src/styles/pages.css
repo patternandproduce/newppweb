@@ -211,7 +211,15 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  filter: grayscale(1);
+  transition:
+    filter 0.65s ease,
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.vthumb:hover img,
+.vthumb:focus-visible img,
+.vthumb:active img {
+  filter: grayscale(0);
 }
 .vc:hover .vthumb img {
   transform: scale(1.06);

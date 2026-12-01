@@ -12,7 +12,7 @@ export default function VideoCard({ video, phase, onOpen, showText = false, eage
           src={thumbOf(video) || IMG.studio.src}
           alt="" width="320" height="180"
           loading={eager ? 'eager' : 'lazy'} decoding="async"
-          style={thumbOf(video) ? undefined : { objectPosition: '45% 40%', filter: 'grayscale(1) brightness(.7)' }}
+          style={thumbOf(video) ? undefined : { objectPosition: '45% 40%' }}
         />
         <span className="vplay"><Icon name="play" size={22} /></span>
         {video.duration && <span className="vdur">{video.duration}</span>}
