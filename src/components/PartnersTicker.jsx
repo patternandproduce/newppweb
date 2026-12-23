@@ -1,9 +1,9 @@
-import marsdenLogo from "../assets/img/marsden.jpg";
+
 import clothingLambsLogo from "../assets/img/cllogo.jpg";
 import aso_ase from "../assets/img/aso_ase.jpg";
 
 const PARTNERS = [
-  { name: "Marsden", logo: marsdenLogo },
+
   { name: "Clothing Lambs", logo: clothingLambsLogo },
   { name: "Aso Ase", logo: aso_ase }
 ];

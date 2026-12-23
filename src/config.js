@@ -1,6 +1,5 @@
 /* Public application settings. Secrets are kept in Vercel server environment variables. */
 
-
 export const API_BASE = Boolean(
   import.meta.env.VITE_SUPABASE_URL &&
   import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY,
